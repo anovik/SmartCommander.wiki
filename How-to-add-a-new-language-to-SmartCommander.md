@@ -13,3 +13,5 @@ You can use this online project as well, translate online and download the resou
 - after you added a new resource file, make sure to rebuild the project. If everything is ok, you will see the new language in Options window (select Language tab). If not, double-check the name of resource file.
 
 That's it, in case of a problem, feel free to post a new GitHub issue.
+
+In case you've found an error in the existing translation, please feel free to open a PR fixing it or post an issue. Thanks!
